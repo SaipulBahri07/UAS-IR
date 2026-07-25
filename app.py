@@ -10,7 +10,7 @@ RATING_WORD_TO_NUM = {"One": 1, "Two": 2, "Three": 3, "Four": 4, "Five": 5}
 # ---------------------------------------------------------------------------
 CUSTOM_CSS = """
 <style>
-    #MainMenu, footer, header {visibility: hidden;}
+    /*#MainMenu, footer, header {visibility: hidden;}*/
 
     .stApp {
         background: radial-gradient(circle at 15% 0%, #1b2340 0%, #0f1425 45%, #0a0e1a 100%);
